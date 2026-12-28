@@ -1,4 +1,4 @@
-// Entry: write entry.txt to /output/entry.txt.
+// Entry (validated): write entry.txt to /output/entry.txt.
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
